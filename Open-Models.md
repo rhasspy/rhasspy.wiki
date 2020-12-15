@@ -1,5 +1,3 @@
-# Open Models
-
 The following models have been trained for [Rhasspy](https://github.com/rhasspy/rhasspy) using open datasets.
 
 ## Speech to Text
