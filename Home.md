@@ -2,9 +2,9 @@
 
 On this page you will find links to several tutorials and documentation
 
-## Beginner tutorial to install Rhasspy and connect to Home Assistant on a Raspberry Pi
+## Beginner tutorial to install Rhasspy and connect to Home Assistant
 In this tutorial, you will learn how to install Rhasspy as an Add-On in Home Assistant.
-It assumes you already have Home Assistant installed on a Raspberry Pi.
+There are section for a single device installation (on a Raspberry Pi) and NUC based installs.
 [Installation of Rhasspy as Add On](https://github.com/rhasspy/rhasspy/wiki/Installation-of-Rhasspy-as-Add-On)
 
 ## Read the docs
