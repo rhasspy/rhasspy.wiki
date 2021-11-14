@@ -7,5 +7,7 @@ https://www.home-assistant.io/installation/raspberrypi
 Browse to the Supervisor tabs on the left menu in Home Assistant and click on the Add-on store tabs.
 ![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-addonstore.png)
 On that page, click on the three vertical dots on the right and add this repo: https://github.com/rhasspy/hassio-addons
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-add-repo.png)
 
-
+After that, scroll down on the Add-on store, where you will find all add-on available from that repo. There are add-on for TTS, but on this tutorial choose Rhasspy Assistant
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-added-repo.png)
