@@ -11,3 +11,10 @@ On that page, click on the three vertical dots on the right and add this repo: h
 
 After that, scroll down on the Add-on store, where you will find all add-on available from that repo. There are add-on for TTS, but on this tutorial choose Rhasspy Assistant
 ![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-added-repo.png)
+
+Click install.
+
+For connection with Home Assistant, it is important that both Rhasspy and Home Assistant are on the same MQTT broker.
+If you do not already have a broker somewhere, it is recommended to use the MQTT Add-on in Home Assistant.
+You can find a guide here: https://github.com/home-assistant/addons/blob/master/mosquitto/DOCS.md
+
