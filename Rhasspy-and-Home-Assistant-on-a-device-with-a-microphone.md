@@ -1,0 +1,1 @@
+# Rhasspy and Home Assistant on a device with a microphone
