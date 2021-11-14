@@ -19,11 +19,7 @@ If you do not already have a broker somewhere, it is recommended to use the MQTT
 You can find a guide here: https://github.com/home-assistant/addons/blob/master/mosquitto/DOCS.md
 Create a user for Rhasspy or whatever fits your needs, that user is being used by Rhasspy later on.
 
-Assuming you have a broker setup, start the Rhasspy Add-on. After starting, the Rhasspy frontend should be available on your Home Assistant device with port 12101. Browse to that page for further configuration.
-
-## General configuration
-You can read about configuration of the microphone in the next section, but there are a lot of general setting which apply to both methods.
-This guide is here to set those options and connect Rhasspy to Home Assistant via MQTT
+Assuming you have a broker setup, start the Rhasspy Add-on. After starting, the Rhasspy frontend should be available on your Home Assistant device with port 12101. Browse to that page for further configuration following the [Get started](https://rhasspy.readthedocs.io/en/latest/tutorials/#getting-started-guide) guide
 
 ## Rhasspy as a single instance with microphone
 If you have Home Assistant and Rhasspy running on a device with a microphone, you can follow [this guide](https://github.com/rhasspy/rhasspy/wiki/Rhasspy-and-Home-Assistant-on-a-device-with-a-microphone)
