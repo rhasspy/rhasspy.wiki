@@ -16,4 +16,4 @@ Click install and start the Rhasspy Add-on. After starting, the Rhasspy frontend
 
 ## Connect Rhasspy to Home Assistant
 When everything for Rhasspy is setup, both Rhasspy and Home Assistant must be connected to the same MQTT broker.
-This page shows how this can be accomplished
+[This page](https://github.com/rhasspy/rhasspy/wiki/Connect-Rhasspy-and-Home-Assistant) shows how this can be accomplished
