@@ -8,3 +8,6 @@ Go to the webUI of Rhasspy on port 12101 and click on the first icon, it will be
 Set it to External and put the hostname or ip address in the host input box. 1883 is the default port, which should be ok
 Fill in the username and password you have created in the previous section earlier.
 You can also change the siteId to base, server or whatever you want. Default is also ok, but if you want to add satellites later it is best to choose a good name.
+
+Set the Intent Handling to Home Assistant. You can choose the send intents or events, it does not matter at this point because the next pages will provide examples for both settings. And a third, in which case it does not even matter what the setting is.
+Since you have installed Rhasspy as Add-on, it should not be needed to supply a url and token. But you can provide it if some things do not work.
