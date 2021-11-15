@@ -12,10 +12,13 @@ For a connection between Rhasspy and Home Assistant, some settings have to be ch
 More information can be found [here](https://github.com/rhasspy/rhasspy/wiki/Connect-Rhasspy-and-Home-Assistant)
 
 ### Intent Handling with events
+- todo
 
 ### Intent Handling with intents
+- todo
 
 ### Intent Handling with Node-Red
+- todo
 
 ### Read the docs
 If you need more info or other tutorials, you can find that information here https://rhasspy.readthedocs.io/en/latest/
