@@ -11,3 +11,9 @@ You can also change the siteId to base, server or whatever you want. Default is 
 
 Set the Intent Handling to Home Assistant. You can choose the send intents or events, it does not matter at this point because the next pages will provide examples for both settings. And a third, in which case it does not even matter what the setting is.
 Since you have installed Rhasspy as Add-on, it should not be needed to supply a url and token. But you can provide it if some things do not work.
+
+### Intent Handling with events
+
+### Intent Handling with intents
+
+### Intent Handling with Node-Red
