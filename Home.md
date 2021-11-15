@@ -11,6 +11,12 @@ In this tutorial, you will learn how to install Rhasspy as an Add-on in Home Ass
 For a connection between Rhasspy and Home Assistant, some settings have to be changed.
 More information can be found [here](https://github.com/rhasspy/rhasspy/wiki/Connect-Rhasspy-and-Home-Assistant)
 
+### Intent Handling with events
+
+### Intent Handling with intents
+
+### Intent Handling with Node-Red
+
 ### Read the docs
 If you need more info or other tutorials, you can find that information here https://rhasspy.readthedocs.io/en/latest/
 Check out the Tutorial on the tutorials page: https://rhasspy.readthedocs.io/en/latest/tutorials/
