@@ -4,3 +4,6 @@ If you do not already have a broker somewhere, it is recommended to use the MQTT
 You can find a guide here: https://github.com/home-assistant/addons/blob/master/mosquitto/DOCS.md
 Create a user for Rhasspy or whatever fits your needs, that user is being used by Rhasspy later on.
 
+Go to the webUI of Rhasspy on port 12101 and click on the first icon, it will be labeled External MQTT or Internal MQTT.
+Set it to External and put the hostname or ip address in the host input box. 1883 is the default port, which should be ok
+Fill in the username and password you have created in the previous section earlier.
