@@ -10,6 +10,6 @@ Fill in the username and password you have created in the previous section earli
 You can also change the siteId to base, server or whatever you want. Default is also ok, but if you want to add satellites later it is best to choose a good name.
 ![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-mqtt-settings.png)
 
-Set the Intent Handling to Home Assistant. You can choose the send intents or events, it does not matter at this point because the next pages will provide examples for both settings. And a third, in which case it does not even matter what the setting is.
+Set the Intent Handling to Home Assistant. You can choose the send intents or events, it does not matter at this point because the next pages will provide examples for both settings. And also with Node-Red, in which case it does not even matter what the setting is.
 Since you have installed Rhasspy as Add-on, it should not be needed to supply a url and token. But you can provide it if some things do not work.
 ![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-intenthandling.png)
