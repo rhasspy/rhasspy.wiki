@@ -15,7 +15,7 @@ Set the Intent Handling to Home Assistant. You can choose the send intents or ev
 Since you have installed Rhasspy as Add-on, it should not be needed to supply a url and token. But you can provide it if some things do not work.
 ![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-intenthandling.png)
 
-Continue with Intent Handling
+Continue with Intent Handling:  
 [Events](https://github.com/rhasspy/rhasspy/wiki/Intent-Handling-with-HA-and-Events)  
 Intents -todo  
 Node Red -todo  
