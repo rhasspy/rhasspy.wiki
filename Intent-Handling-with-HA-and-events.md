@@ -21,7 +21,15 @@ The first thing what needs to do be done is let Rhasspy know we did something. T
 Add an action with Action Type "Call service" and as the service "MQTT: Publish".
 Set the Topic to "hermes/dialogueManager/endSession" and tick the box in front of "Payload Template"
 
-The payload needs to be a json, fill in `'{"sessionId": "{{trigger.event.data._intent.sessionId}}"}'`
+To let Rhasspy know which session is ended, the sessionId from the trigger is used.
+This can be found by the trigger.event.data._intent.sessionId, note the underscore before intent.
+A as simple response, a "Ok" is send back
+
+The payload needs to be a json, fill in `'{"sessionId": "{{trigger.event.data._intent.sessionId}}", "text" : "ok" }'`
+The ok will be a TTS response on the speaker.
 
 Click save to save to automation, then action box will probably show a warning like "Visual editor is not supported for this configuration"
 This is ok, because we are using templates (the {{trigger.}} stuff) and that is not supported by the Visual editor
+
+When this is done, whenever "turn on the garage light" is spoken, the rhasspy_ChangeLightState is triggered and "ok" will be the answer from Rhasspy.
+Now the automation actually needs to do something.
