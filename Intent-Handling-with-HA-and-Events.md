@@ -38,6 +38,7 @@ Now the automation actually needs to do something.
 ### Handle the intent slots
 In the example, there are two lights: living room lamp and garage light.
 When spoken, the chosen light will be in the "name" slot and the action (turn on/off) is in the "state" slot.
+
 If you want to check on what is called, go to the Developer Tools in Home Assistant and select the "Events" tabs.
 Enter "rhasspy_ChangeLightState" in the Listen to events box and click "start listening". Now the event is shown whenever it is triggered.
 The might be helpful to see what needs to be used in the automation, the whole intent data is available via trigger.event.data._intent as an object.
