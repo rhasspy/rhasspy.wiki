@@ -17,5 +17,5 @@ Since you have installed Rhasspy as Add-on, it should not be needed to supply a 
 
 **Continue with Intent Handling via:**  
 - [Events](https://github.com/rhasspy/rhasspy/wiki/Intent-Handling-with-HA-and-Events)  
-- Intents -todo  
-- Node Red -todo  
+- Intents 
+- Node Red  
