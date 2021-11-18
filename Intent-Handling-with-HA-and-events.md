@@ -12,3 +12,12 @@ The page uses the ChangeLightState intent as an example, when you do a clean ins
 In Home Assistant, go to **Configuration->Automations** and click on the "Add automation" on the bottom of the page. Then click "start with an empty automation"
 Give is it a name (ChangeLightState) and scroll to Triggers
 Choose "Event" as trigger type and set the Event type input box to "rhasspy_ChangeLightState"
+
+This example will not use any conditions, but if it is needed in your use-case you can add them.
+Scroll down to "Actions"
+
+The first thing what needs to do be done is let Rhasspy know we did something. To do that, a message is published to the hermes/dialogueManager/endSession topic with the sessionId and an optional text message. That text message will be translated to an audio response in the TTS system of Rhasspy
+
+Add an action with Action Type "Call service" and as the service "MQTT: Publish".
+Set the Topic to "hermes/dialogueManager/endSession" and tick the box in front of "Payload Template"
+ 
