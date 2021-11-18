@@ -5,7 +5,7 @@ You can find a guide here: https://github.com/home-assistant/addons/blob/master/
 Create a user for Rhasspy or whatever fits your needs, that user is being used by Rhasspy later on.
 
 Go to the webUI of Rhasspy on port 12101 and click on the first icon, it will be labeled External MQTT or Internal MQTT.
-Set it to External and put the hostname or ip address in the host input box. 1883 is the default port, which should be ok
+Set it to External and put the hostname or ip address in the host input box. 1883 is the default port, which should be ok.  
 Fill in the username and password you have created in the previous section earlier.
 You can also change the siteId to base, server or whatever you want. Default is also ok, but if you want to add satellites later it is best to choose a good name.
 ![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-mqtt-settings.png)
