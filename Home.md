@@ -13,7 +13,9 @@ For a connection between Rhasspy and Home Assistant, it is recommend to change s
 [This page](https://github.com/rhasspy/rhasspy/wiki/Connect-Rhasspy-and-Home-Assistant) is providing information on how to do that.
 
 ### Intent Handling with events
-- todo
+One of the methods of handling intents in Home Assistant is the use of events. 
+Rhasspy triggers events in Home Assistant and those can be used in automations to implement logic.
+[Check this page](https://github.com/rhasspy/rhasspy/wiki/Intent-Handling-with-HA-and-events) if you want to learn how.
 
 ### Intent Handling with intents
 - todo
