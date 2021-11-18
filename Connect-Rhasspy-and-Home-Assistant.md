@@ -16,6 +16,6 @@ Since you have installed Rhasspy as Add-on, it should not be needed to supply a 
 ![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-intenthandling.png)
 
 Continue with Intent Handling
-[Events](https://github.com/rhasspy/rhasspy/wiki/Intent-Handling-with-HA-and-Events)
-Intents -todo
-Node Red -todo
+[Events](https://github.com/rhasspy/rhasspy/wiki/Intent-Handling-with-HA-and-Events)  
+Intents -todo  
+Node Red -todo  
