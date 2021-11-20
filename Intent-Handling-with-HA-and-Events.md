@@ -87,7 +87,7 @@ The service will be called with an enity_id of "garage light", which is not supp
 
 Change the enity_id template like this: `entity_id: light.{{trigger.event.data.name.replace(' ', '_')}}`  
 So when the service is called, the enitiy_id will look like this:
-![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-correct-servicecall.png)
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-correct-servicecall.PNG)
 
 ### Expand your automation
 After implementing this starter, you can further expand your automations.  
