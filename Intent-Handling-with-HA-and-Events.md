@@ -49,3 +49,32 @@ If you want to check on what is called, go to the Developer Tools in Home Assist
 Enter "rhasspy_ChangeLightState" in the Listen to events box and click "start listening". Now the event is shown whenever it is triggered.
 The might be helpful to see what needs to be used in the automation, the whole intent data is available via trigger.event.data._intent as an object.
 
+Since having to create an automation for every device is not very practical, the best way to handle action is by using templates.
+For a light, we only need the action and which enitity_id.
+As you can quickly spot, then device have spaces in the name (garage light). Home Assistant does not have spaces in entity id's so there are two thing possile
+- change the names in your sentences
+- replace the spaces in you automation with an underscore
+
+Since we use the example as a base, a template is created to replace the space.
+The example assumes you have a light named garage_light.
+
+Go back to the automation you have created for ChangeLightState and scroll down to "Actions" again.
+Click on "Add action".  
+Since we need to add template and the visual editor does not support that, click on the three vertical dots on the right and choose "Edit in YAML"
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-add-action-yaml.png)
+A call has to be made to a service for turning a light on or off, this is done via `light.turn_off` and `light.turn_on`. 
+But this automation must be able to do both, so we use a template. 
+
+The slots are available on the event via trigger.event.data.\<slotname>, so the state will be trigger.event.data.state. 
+Add this line to the automation field
+
+`service_template: light.turn_{{trigger.event.data.state}}`
+
+Also, we want the name of the light. We need to pass the entity as data to the service: 
+`data:`
+  `entity_id: light.{{trigger.event.data.name}}`
+
+The action should look like this:
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-add-action-light.png)
+
+
