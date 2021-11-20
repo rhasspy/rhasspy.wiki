@@ -4,7 +4,8 @@ More info about this can be found [here](https://www.home-assistant.io/integrati
 This can be set in the Intent Handling section. Choose "Send intents to Home Assistant".
 
 There are some pro's and con's about intents. This biggest pro is probably that you can write intent scripts which can be used with the above mentioned voice assistants
-A downside is whenever you want to add or change a behaviour, a restart of Home Assistant is needed.
+A downside is whenever you want to add or change a behaviour, a restart of Home Assistant is needed.  
+Debugging can also be hard.
 
 ### Add configuration
 For using intents, there are two entries needed in the configuration.yaml of Home Assistant, so open the file and add
@@ -25,3 +26,4 @@ Every property on the intent can be found by using the template {{_intent}}, ses
 
 Add an action to publish a message, the configuratin should now look like:  
 ![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-intent-action.png)
+Again, pay attention to the indentation.
