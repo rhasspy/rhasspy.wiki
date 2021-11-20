@@ -5,3 +5,16 @@ This can be set in the Intent Handling section. Choose "Send intents to Home Ass
 
 There are some pro's and con's about intents. This biggest pro is probably that you can write intent scripts which can be used with the above mentioned voice assistants
 A downside is whenever you want to add or change a behaviour, a restart of Home Assistant is needed.
+
+### Add configuration
+For using intents, there are two entries needed in the configuration.yaml of Home Assistant, so open the file and add
+
+`intent:`  
+`intent_script:`
+
+The first is to let Home Asssistant know it can expect incoming intents and the latter is the part where the actual logic is being implemented
+
+### Create intent scripts
+As with the events, this page will also use the ChangeLightState as an example to create the logic needed.
+The first we need to do is let Rhasspy know we are handling the intent. That is done by publishing a message with the sessionId to the hermes/dialogueManager/endSession topic.  
+That way, Rhasspy know's the intent is handled and closes the session. Otherwise it will close the session with a timeout after about 30 seconds.
