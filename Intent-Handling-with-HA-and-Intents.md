@@ -52,3 +52,6 @@ Note that there should be two spaces indentation before entity_id, making your t
 As you can see, we also change the "text" to make a more comprehensive response than just "ok"
 
 
+### Expand the intent script
+These are some basics about the intent_script, you can expand them to fit your needs in Home Automation
+
