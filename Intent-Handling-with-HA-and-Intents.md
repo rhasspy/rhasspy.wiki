@@ -25,5 +25,5 @@ Remember to indent it with 2 spaces after each colon, otherwise your configurati
 Every property on the intent can be found by using the template {{_intent}}, sessionId is also a property.  
 
 Add an action to publish a message, the configuratin should now look like:  
-![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-intent-action.png)
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-intent-action.png)  
 Again, pay attention to the indentation.
