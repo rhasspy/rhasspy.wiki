@@ -18,3 +18,10 @@ The first is to let Home Asssistant know it can expect incoming intents and the 
 As with the events, this page will also use the ChangeLightState as an example to create the logic needed.
 The first we need to do is let Rhasspy know we are handling the intent. That is done by publishing a message with the sessionId to the hermes/dialogueManager/endSession topic.  
 That way, Rhasspy know's the intent is handled and closes the session. Otherwise it will close the session with a timeout after about 30 seconds.
+
+Just below the `intent_script:` add the line with the intentname you want to create code for. In this case `ChangeLightState`.  
+Remember to indent it with 2 spaces after each colon, otherwise your configuration file will be invalid.  
+Every property on the intent can be found by using the template {{_intent}}, sessionId is also a property.  
+
+Add an action to publish a message, the configuratin should now look like:  
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-intent-action.png)
