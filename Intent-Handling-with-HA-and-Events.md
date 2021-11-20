@@ -72,9 +72,10 @@ Add this line to the automation field
 
 Also, we want the name of the light. We need to pass the entity as data to the service:  
 
-`data:`
+`data:  `
   `entity_id: light.{{trigger.event.data.name}}`
 
+The entity_id must have an indent of two spaces!
 The action should look like this:
 ![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-add-action-light.png)
 
