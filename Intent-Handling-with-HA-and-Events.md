@@ -80,3 +80,8 @@ The action should look like this:
 ![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-add-action-light.png)
 
 
+When going back to the Developer Tool and listening to the event, the problem with the spaces in the name can be quickly spotted:
+
+
+The service will be called with an enity_id of "garage light", which is not supported so we need to change the template to replace the space with an underscore
+
