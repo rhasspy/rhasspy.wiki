@@ -9,9 +9,14 @@ A downside is that other (voice assistants) systems also need to trigger those e
 
 The page uses the ChangeLightState intent as an example, when you do a clean install of Rhasspy this intent is listed in the sentences.
 
-In Home Assistant, go to **Configuration->Automations** and click on the "Add automation" on the bottom of the page. Then click "start with an empty automation"
+In Home Assistant, go to **Configuration->Automations** and click on the "Add automation" on the bottom of the page.
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-add-automation.PNG)
+
+Then click "start with an empty automation"
 Give is it a name (ChangeLightState) and scroll to Triggers
 Choose "Event" as trigger type and set the Event type input box to "rhasspy_ChangeLightState"
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-eventtype.PNG)
+
 
 This example will not use any conditions, but if it is needed in your use-case you can add them.
 Scroll down to "Actions"
@@ -31,6 +36,7 @@ The ok will be a TTS response on the speaker.
 
 Click save to save to automation, then action box will probably show a warning like "Visual editor is not supported for this configuration"
 This is ok, because we are using templates (the {{trigger.}} stuff) and that is not supported by the Visual editor
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-automation-action.PNG)
 
 When this is done, whenever "turn on the garage light" is spoken, the rhasspy_ChangeLightState is triggered and "ok" will be the answer from Rhasspy.
 Now the automation actually needs to do something.
