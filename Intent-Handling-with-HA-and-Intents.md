@@ -29,12 +29,26 @@ Add an action to publish a message, the configuration should now look like:
 Again, pay attention to the indentation.
 
 ### Handle the intent slots
+In the example, there are two lights: living room lamp and garage light. When spoken, the chosen light will be in the "name" slot and the action (turn on/off) is in the "state" slot.
+
+Since having to create a script for every device is not very practical, the best way to handle this is by using templates. For a light, we only need the action and which entity id. As you can quickly spot, the devices have spaces in the name (garage light). Home Assistant does not have spaces in entity id's so there are two options:  
+
+- change the names in your sentences
+- replace the spaces in you automation with an underscore
+
+Since we use the example as a base, a template is created to replace the space. The example assumes you have a light with an entity id garage_light. If you have a light with "Garage light" set as name, then the entity will be light.garage_light  
+
 The slots on the intent are directly available in the script via templates. The slot for the state can be handled via {{state}}  
 Add an action with
 
 `- service_template: light.turn_{{state}}`
 
-The data is also a template, add this as well  
+The data is also a template, we replace the space with an underscore to create light.garage_light:  
 ``        data:``  
-          ``entity_id: light.{{name.replace(' ','_')}}``
+          ``entity_id: light.{{name.replace(' ','_')}}``  
+Note that there should be two spaces indentation before entity_id, making your total intent_script like this:  
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-intentscript-complete.png)
+
+As you can see, we also change the "text" to make a more comprehensive response than just "ok"
+
 
