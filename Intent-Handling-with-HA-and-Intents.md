@@ -28,4 +28,13 @@ Add an action to publish a message, the configuration should now look like:
 ![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-intent-action.png)  
 Again, pay attention to the indentation.
 
-### 
+### Handle the intent slots
+The slots on the intent are directly available in the script via templates. The slot for the state can be handled via {{state}}  
+Add an action with
+
+`- service_template: light.turn_{{state}}`
+
+The data is also a template, add this as well  
+``        data:``  
+          ``entity_id: light.{{name.replace(' ','_')}}``
+
