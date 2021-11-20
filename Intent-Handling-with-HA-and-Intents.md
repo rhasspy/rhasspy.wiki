@@ -24,6 +24,6 @@ Just below the `intent_script:` add the line with the intentname you want to cre
 Remember to indent it with 2 spaces after each colon, otherwise your configuration file will be invalid.  
 Every property on the intent can be found by using the template {{_intent}}, sessionId is also a property.  
 
-Add an action to publish a message, the configuratin should now look like:  
+Add an action to publish a message, the configuration should now look like:  
 ![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-intent-action.png)  
 Again, pay attention to the indentation.
