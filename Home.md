@@ -18,7 +18,8 @@ Rhasspy triggers events in Home Assistant and those can be used in automations t
 [Check this page](https://github.com/rhasspy/rhasspy/wiki/Intent-Handling-with-HA-and-events) if you want to learn how.
 
 ### Intent Handling with intents
-- todo
+Another method is the use of inents. This is similar to other voice assistant components in Home Assistant
+[Go here](https://github.com/rhasspy/rhasspy/wiki/Intent-Handling-with-HA-and-Intents) if you want to know about sending intents to Home Assistant
 
 ### Intent Handling with Node-Red
 - todo
