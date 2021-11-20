@@ -89,6 +89,12 @@ Change the enity_id template like this: `entity_id: light.{{trigger.event.data.n
 So when the service is called, the enitiy_id will look like this:
 ![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-correct-servicecall.PNG)
 
+### Change TTS response
+At this point, Rhasspy will always respond with "ok". If you want to let Rhasspy also to speak what is done and where, you can expand the "text" node in the MQTT.publish call, also with a template:
+
+`'{"sessionId": "{{trigger.event.data._intent.sessionId}}", "text" : "ok, {{trigger.event.data.name}} has been turned {{trigger.event.data.state}}." }'`
+
+
 ### Expand your automation
 After implementing this starter, you can further expand your automations.  
 Using templates is a powerful way to group your automations.
