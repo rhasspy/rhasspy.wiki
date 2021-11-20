@@ -50,7 +50,7 @@ Enter "rhasspy_ChangeLightState" in the Listen to events box and click "start li
 The might be helpful to see what needs to be used in the automation, the whole intent data is available via trigger.event.data._intent as an object.
 
 Since having to create an automation for every device is not very practical, the best way to handle action is by using templates.
-For a light, we only need the action and which enitity_id.
+For a light, we only need the action and which entity id.
 As you can quickly spot, then device have spaces in the name (garage light). Home Assistant does not have spaces in entity id's so there are two thing possile
 - change the names in your sentences
 - replace the spaces in you automation with an underscore
