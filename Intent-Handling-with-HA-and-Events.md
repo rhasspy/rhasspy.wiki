@@ -70,7 +70,8 @@ Add this line to the automation field
 
 `service_template: light.turn_{{trigger.event.data.state}}`
 
-Also, we want the name of the light. We need to pass the entity as data to the service: 
+Also, we want the name of the light. We need to pass the entity as data to the service:  
+
 `data:`
   `entity_id: light.{{trigger.event.data.name}}`
 
