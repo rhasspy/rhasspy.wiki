@@ -81,7 +81,7 @@ The action should look like this:
 
 
 When going back to the Developer Tool and listening to the event, the problem with the spaces in the name can be quickly spotted:
-
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-incorrect-servicecall.png)
 
 The service will be called with an enity_id of "garage light", which is not supported so we need to change the template to replace the space with an underscore
 
