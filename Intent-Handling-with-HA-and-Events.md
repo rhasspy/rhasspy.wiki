@@ -4,7 +4,7 @@ Choose "Send events to Home Assistant".
 There are some pro's and con's about sending events. 
 This biggest pro is probably that when using events, you can create Automations from within Home Assistant with platform "event" as a trigger.
 So when you create a new intent or if you want to change to logic in your intent handling, you can simply add or change an automation and reload it.
-There is no need to restart Home Assistant that way.
+There is no need to restart Home Assistant that way. Debugging is easy with the event listener page and the automation traces.  
 A downside is that other (voice assistants) systems also need to trigger those events if you want to reuse them.
 
 The page uses the ChangeLightState intent as an example, when you do a clean install of Rhasspy this intent is listed in the sentences.
