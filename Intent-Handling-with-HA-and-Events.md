@@ -55,8 +55,8 @@ As you can quickly spot, the devices have spaces in the name (garage light). Hom
 - change the names in your sentences
 - replace the spaces in you automation with an underscore
 
-Since we use the example as a base, a template is created to replace the space.
-The example assumes you have a light named garage_light.
+Since we use the example as a base, a template is created to replace the space. 
+The example assumes you have a light with an entity id garage_light. If you have a light with "Garage light" set as name, then the entity_id will be light.garage_light  
 
 Go back to the automation you have created for ChangeLightState and scroll down to "Actions" again.
 Click on "Add action".  
