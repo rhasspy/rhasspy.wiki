@@ -38,7 +38,8 @@ Set the property box to `payload.intent.intentName` and in the box below add "Ch
 ![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-findintent.png)  
 
 These three nodes will be the first subflow, select all nodes and from the topright hamburger menu choose **Subflows->Selection to subflow**  
-The nodes will collapse to one subflow node, double click it and then click on the "edit subflow template" button to drive into the first subflow. 
+The nodes will collapse to one subflow node, double click it and then click on the "edit subflow template" button to drive into the first subflow.  
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-add-subflow.png)
 
 Now some outputs need to be added to the subflow.  
 On the top there are buttons behind the "output" label. For each intent an output must be added, at this point there is only one so add one output.  
