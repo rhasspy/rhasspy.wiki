@@ -1,0 +1,4 @@
+If you are already familiar with Node Red, it might be a good idea to integrate Node Red with Rhasspy.
+Node Red is also a good option if you want to have Home Assistant and Rhasspy less integrated with eachother.
+
+There are several ways for connecting to Rhasspy with Node Red, like websockets, but this example will use MQTT because we want to connect Rhasspy with Home Assistant leveraging the power of Node Red
