@@ -12,6 +12,10 @@ After installing, open the webUI and an empty flow page will appear, or if you a
 ### Add MQTT node and a new broker connection
 Give the flow a good name by double clicking the name in the tab.  
 On the left side of the screen, scroll down to the "network" accordion menu and drag the "MQTT in" node to the flow. Double click it to bring up the properties dialogue and click the small pencil to add a new broker.  
+Fill in the ip adres of your Home Assistant in de host input box on the "Connection" tab and on the Security tab fill the credentials you created in the [Connect Rhasspy and Home Assistant](https://github.com/rhasspy/rhasspy/wiki/Connect-Rhasspy-and-Home-Assistant) step.  
+Click ADD to add the broker and put "hermes/intent/#" in the topic input box
+
+After that click Done
 
 - todo
 
