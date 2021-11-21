@@ -28,20 +28,19 @@ The first thing always needed to let Rhasspy know an intent is handled, is to pu
 We are going to use subflows, so the first thing added is a "change" node to set the global.sessionId so it can be used everywhere.  
 In the left accordion menu, look for the "Change" node and add it the flow. Drag a link from the MQTT-in node to the Change Node.  
 Double click to open the properties and set the `global.sessionId` to `msg.payload.sessionId`  
--image here
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-set-sessionid.png)
 
 ### Add subflow for further processing
 When using Rhasspy, chances are that you want to handle multiple intents. This example only uses ChangeLightState, but preparations are made to easily add more intents.  
 For this functionality the "Switch" node is used, so find it in the left menu and drag it to the flow. Connect the Change node and the Switch node  
 Double click the switch node to bring up the properties editor and give it a name (FindIntent).  
 Set the property box to `payload.intent.intentName` and in the box below add "ChangeLightState"  
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-findintent.png)  
+
+These three nodes will be the first subflow, select all nodes and from the topright hamburger menu choose **Subflows->Selection to subflow**  
+The nodes will collapse to one subflow node, double click it and then click on the "edit subflow template" button to drive into the first subflow. 
+
+Now some outputs need to be added to the subflow.  
+On the top there are buttons behind the "output" label. For each intent an output must be added, at this point there is only one so add one output.  
+When adding more intents, you can simple add another switch the FindIntent node, add an extra output and connect them. 
 -image here
-
-- todo
-
-### End the session sublow
-
-- todo
-
-### Add subflow for ChangeLightState
-- todo
