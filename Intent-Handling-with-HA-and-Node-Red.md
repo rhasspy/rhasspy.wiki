@@ -21,9 +21,21 @@ Put "hermes/intent/#" in the topic input box and then Done
 
 ### Using subflows
 For a better overview of all the logic, the various nodes can be grouped together in subflows. That makes them reusable and the main flow will be less cluttered with all kinds of nodes.
-If you want to read more about subflows, have a look at the [documentation](https://nodered.org/docs/user-guide/editor/workspace/subflows)
+If you want to read more about subflows, have a look at the [documentation](https://nodered.org/docs/user-guide/editor/workspace/subflows)  
 
-### Add subflow for Intent Recognition
+### End the session
+The first thing always needed to let Rhasspy know an intent is handled, is to publish a message with the sessionId to `hermes/dialogueManager/endSession`  
+We are going to use subflows, so the first thing added is a "change" node to set the global.sessionId so it can be used everywhere.  
+In the left accordion menu, look for the "Change" node and add it the flow. Drag a link from the MQTT-in node to the Change Node.  
+Double click to open the properties and set the `global.sessionId` to `msg.payload.sessionId`  
+-image here
+
+### Add subflow for further processing
+When using Rhasspy, chances are that you want to handle multiple intents. This example only uses ChangeLightState, but preparations are made to easily add more intents.  
+For this functionality the "Switch" node is used, so find it in the left menu and drag it to the flow. Connect the Change node and the Switch node  
+Double click the switch node to bring up the properties editor and give it a name (FindIntent).  
+Set the property box to `payload.intent.intentName` and in the box below add "ChangeLightState"  
+-image here
 
 - todo
 
