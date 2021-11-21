@@ -3,10 +3,12 @@ Node Red is also a good option if you want to have Home Assistant and Rhasspy le
 
 There are several ways for connecting to Rhasspy with Node Red, like websockets, but this example will use MQTT because we want to connect Rhasspy with Home Assistant leveraging the power of Node Red.
 
+### Install Node Red Add-on
 If you already have a Node Red server setup somewhere, be sure to add the Home Assistant nodes. These are already in the Home Assistant Add-on.
 Assuming you do not have already have a Node Red server, you can find more about the installing of this add-on [here](https://github.com/hassio-addons/addon-node-red)  
 
-After installing, open the webUI and an empty flow page will apear.  
+After installing, open the webUI and an empty flow page will appear, or if you already have a flow you can create a new one.
 
+### Add MQTT node and a new broker connection
 Give the flow a good name by double clicking the name in the tab.  
-On the left side of the screen, scoll down to the "network" accordion menu and drag the "MQTT in" node to the flow. Double click it to bring up the properties dialogue and click the small pencil to add a new broker.  
+On the left side of the screen, scroll down to the "network" accordion menu and drag the "MQTT in" node to the flow. Double click it to bring up the properties dialogue and click the small pencil to add a new broker.  
