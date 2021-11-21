@@ -22,8 +22,8 @@ Another method is the use of intents. This is similar to other voice assistant c
 [Go here](https://github.com/rhasspy/rhasspy/wiki/Intent-Handling-with-HA-and-Intents) if you want to learn about sending intents to Home Assistant
 
 ### Intent Handling with Node-Red
-The last method, but certainly not the least, it connecting Rhasspy and Home Assistant via Node Red
-[Here](https://github.com/rhasspy/rhasspy/wiki/Intent-Handling-with-HA-and-Node-Red) is the page giving you an example on how you can achieve that.  
+The last method, but certainly not the least, it connecting Rhasspy and Home Assistant via Node Red  
+[Here is the page](https://github.com/rhasspy/rhasspy/wiki/Intent-Handling-with-HA-and-Node-Red) giving you an example on how you can achieve that.  
 If you want to learn more about Node Red, check [here](https://nodered.org/)
 
 ### Read the docs
