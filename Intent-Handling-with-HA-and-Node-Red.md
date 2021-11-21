@@ -28,7 +28,9 @@ The first thing always needed to let Rhasspy know an intent is handled, is to pu
 We are going to use subflows, so the first thing added is a "change" node to set the global.sessionId so it can be used everywhere.  
 In the left accordion menu, look for the "Change" node and add it the flow. Drag a link from the MQTT-in node to the Change Node.  
 Double click to open the properties and set the `global.sessionId` to `msg.payload.sessionId`  
-![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-set-sessionid.png)
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-set-sessionid.png)  
+
+Click "Deploy" to save the flow
 
 ### Add subflow for further processing
 When using Rhasspy, chances are that you want to handle multiple intents. This example only uses ChangeLightState, but preparations are made to easily add more intents.  
@@ -45,4 +47,20 @@ The nodes will collapse to one subflow node, double click it and then click on t
 Now some outputs need to be added to the subflow.  
 On the top there are buttons behind the "output" label. For each intent an output must be added, at this point there is only one so add one output.  
 When adding more intents, you can simple add another switch the FindIntent node, add an extra output and connect them.  
-![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-add-output.png)
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-add-output.png)  
+
+Click "Deploy" to save the flow  
+
+You can close the subflow or switch to the main flow tab, a new connection to the right can be seen on the subflow just created.
+
+### End the Session subflow
+Another flow we always need to respond to Rhasspy is a flow which takes a plain-text as input and publishes that text, together with the global sessionId, to Rhasspy.  
+To do this, choose **Subflows->Add subflow** in the topright hamburger menu and drag a "template" and a "mqtt out" node to the flow.  
+Check the "1" next to the input and connect all nodes. The input to the template in and the template out to the mqtt node.  
+Double click the template node and add `{"sessionId" : "{{global.sessionId}}","text": "{{payload}}"}` in the Template text-area field.  
+Enter the properties for the MQTT out node and choose the already added broker. Set the topic to `hermes/dialogueManager/endSession`  
+--image  
+With these to node, a textual message coming from the input will be transformed to text and together with the global sessionId, will be publish to Rhasspy on the endSession topic. That way Rhasspy know the intent is handled and speech must be generated.  
+
+Click "Deploy" to save the flow
+
