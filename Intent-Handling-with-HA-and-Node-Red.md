@@ -12,3 +12,20 @@ After installing, open the webUI and an empty flow page will appear, or if you a
 ### Add MQTT node and a new broker connection
 Give the flow a good name by double clicking the name in the tab.  
 On the left side of the screen, scroll down to the "network" accordion menu and drag the "MQTT in" node to the flow. Double click it to bring up the properties dialogue and click the small pencil to add a new broker.  
+
+- todo
+
+### Using subflows
+
+- todo
+
+### Add subflow for Intent Recognition
+
+- todo
+
+### End the session sublow
+
+- todo
+
+### Add subflow for ChangeLightState
+- todo
