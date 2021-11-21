@@ -18,12 +18,10 @@ Click ADD to add the broker
 
 Put "hermes/intent/#" in the topic input box and then Done  
 ![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-add-topic.png)
- 
-- todo
 
 ### Using subflows
-
-- todo
+For a better overview of all the logic, the various nodes can be grouped together in subflows. That makes them reusable and the main flow will be less cluttered with all kinds of nodes.
+If you want to read more about subflows, have a look at the [documentation](https://nodered.org/docs/user-guide/editor/workspace/subflows)
 
 ### Add subflow for Intent Recognition
 
