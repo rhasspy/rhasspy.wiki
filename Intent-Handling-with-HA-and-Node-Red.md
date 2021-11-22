@@ -62,5 +62,21 @@ Enter the properties for the MQTT out node and choose the already added broker. 
 --image  
 With these to node, a textual message coming from the input will be transformed to text and together with the global sessionId, will be publish to Rhasspy on the endSession topic. That way Rhasspy know the intent is handled and speech must be generated.  
 
-Click "Deploy" to save the flow
+Click "Deploy" to save the flow and go back to the main flow.  
+
+The newly created sublow and the sublow created earlier are now available in the left accordion menu under "sublows"  
+Drag the endSession sublfow to the main flow, we have now a standard input flow listening to the intents and a standard output flow publishing the sessionId and a text back to Rhasspy.  
+--image
+
+The text is still empty, so we are going to create a subflow for the ChangeLightState intent.
+
+### Sublow for ChangeLightState 
+To create a subflow for an intent, choose **Subflows->Add subflow** in the topright hamburger menu. Double click on the flow tab to rename it.  
+In the case "ChangeLightState"  
+Set the inputs to 1, this will add an input node. Also add one output node by clicking the "+" sign behind the output label.  
+Open up the "home assistant" node tab and drag a "call service" node to the flow. Double click the properties to set a server.  
+You can add a server in the base URL, but assuming you have Node Red installed as an add-on, tick the "I Use The Home Assistant Add-On" checkbox and click "Add".  
+
+
+
 
