@@ -1,7 +1,8 @@
 # Rhasspy 2.5 Wiki
 
 On this page you will find links to several tutorials and documentation.
-It is written with a beginner level in mind, so a lot of options will be left to default.
+It is written with a beginner level in mind, so a lot of options will be left to default.  
+We hope this wiki asnwers a lot of questions about how to connect Rhasspy and Home Assistant
 
 ### Install Rhasspy as Home Assistant Add-on
 In this guide, you will learn how to install Rhasspy as an Add-on in Home Assistant.
