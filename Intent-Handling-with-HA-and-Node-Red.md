@@ -16,7 +16,8 @@ Fill in the ip adres of your Home Assistant in de host input box on the "Connect
 Click ADD to add the broker  
 ![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-add-broker.png)
 
-Put "hermes/intent/#" in the topic input box and then Done  
+Put "hermes/intent/#" in the topic input box and be sure to select "a Parsed JSON Object" as Output.  
+Then click Done  
 ![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-add-topic.png)
 
 ### Using subflows
