@@ -60,14 +60,14 @@ To do this, choose **Subflows->Add subflow** in the topright hamburger menu and 
 Check the "1" next to the input and connect all nodes. The input to the template in and the template out to the mqtt node.  
 Double click the template node and add `{"sessionId" : "{{global.sessionId}}","text": "{{payload}}"}` in the Template text-area field.  
 Enter the properties for the MQTT out node and choose the already added broker. Set the topic to `hermes/dialogueManager/endSession`  
---image  
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-endsession-sublow.png)  
 With these to node, a textual message coming from the input will be transformed to text and together with the global sessionId, will be publish to Rhasspy on the endSession topic. That way Rhasspy know the intent is handled and speech must be generated.  
 
 Click "Deploy" to save the flow and go back to the main flow.  
 
 The newly created sublow and the sublow created earlier are now available in the left accordion menu under "sublows"  
 Drag the endSession sublfow to the main flow, we have now a standard input flow listening to the intents and a standard output flow publishing the sessionId and a text back to Rhasspy.  
---image
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-new-subflows.png)
 
 The text is still empty, so we are going to create a subflow for the ChangeLightState intent.
 
