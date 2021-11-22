@@ -2,7 +2,11 @@
 
 On this page you will find links to several tutorials and documentation.
 It is written with a beginner level in mind, so a lot of options will be left to default.  
-We hope this wiki wiil give you a good start at connecting Rhasspy and Home Assistant, but if you do have questions the community forum is also there for you. You can find it here https://community.rhasspy.org/
+We hope this wiki will give you a good start at connecting Rhasspy and Home Assistant, but if you do have questions the community forum is also there for you. You can find it here https://community.rhasspy.org/
+
+### Read the docs
+If you need more info or other tutorials, check the forum or find information here https://rhasspy.readthedocs.io/en/latest/
+Check out the Tutorial on the tutorials page: https://rhasspy.readthedocs.io/en/latest/tutorials/
 
 ### Install Rhasspy as Home Assistant Add-on
 In this guide, you will learn how to install Rhasspy as an Add-on in Home Assistant.
@@ -26,7 +30,3 @@ Another method is the use of intents. This is similar to other voice assistant c
 The last method, but certainly not the least, it connecting Rhasspy and Home Assistant via Node Red  
 [Here is the page](https://github.com/rhasspy/rhasspy/wiki/Intent-Handling-with-HA-and-Node-Red) giving you an example on how you can achieve that.  
 If you want to learn more about Node Red, check [here](https://nodered.org/)
-
-### Read the docs
-If you need more info or other tutorials, you can find that information here https://rhasspy.readthedocs.io/en/latest/
-Check out the Tutorial on the tutorials page: https://rhasspy.readthedocs.io/en/latest/tutorials/
