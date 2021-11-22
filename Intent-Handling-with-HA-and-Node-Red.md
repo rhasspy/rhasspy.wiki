@@ -61,7 +61,7 @@ Check the "1" next to the input and connect all nodes. The input to the template
 Double click the template node and add `{"sessionId" : "{{global.sessionId}}","text": "{{payload}}"}` in the Template text-area field.  
 Enter the properties for the MQTT out node and choose the already added broker. Set the topic to `hermes/dialogueManager/endSession`  
 ![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-endsession-sublow.png)  
-With these to node, a textual message coming from the input will be transformed to text and together with the global sessionId, will be publish to Rhasspy on the endSession topic. That way Rhasspy know the intent is handled and speech must be generated.  
+With these two nodes, a textual message coming from the input will be transformed to text and together with the global sessionId, will be publish to Rhasspy on the endSession topic. That way Rhasspy know the intent is handled and speech must be generated.  
 
 Click "Deploy" to save the flow and go back to the main flow.  
 
