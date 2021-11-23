@@ -1,7 +1,7 @@
 If you are already familiar with Node Red, it might be a good idea to integrate Node Red with Rhasspy.
-Node Red is also a good option if you want to have Home Assistant and Rhasspy less integrated with eachother.
+Node Red is also a good option if you want to have Home Assistant and Rhasspy less integrated with each other.
 
-There are several ways for connecting to Rhasspy with Node Red, like websockets, but this example will use MQTT because we want to connect Rhasspy with Home Assistant leveraging the power of Node Red.
+There are several ways for connecting to Rhasspy with Node Red, like websockets, but this example will use MQTT.
 
 ### Install Node Red Add-on
 If you already have a Node Red server setup somewhere, be sure to add the Home Assistant nodes. These are already in the Home Assistant Add-on.
@@ -77,6 +77,57 @@ In the case "ChangeLightState"
 Set the inputs to 1, this will add an input node. Also add one output node by clicking the "+" sign behind the output label.  
 Open up the "home assistant" node tab and drag a "call service" node to the flow. Double click the properties to set a server.  
 You can add a server in the base URL, but assuming you have Node Red installed as an add-on, tick the "I Use The Home Assistant Add-On" checkbox and click "Add".  
+Drag two function nodes and a template node to the flow as well, those will be used to get the slots and generate a text to the output.  
+
+Double click a Function node an write or copy this code
+<pre>
+for (var i in msg.payload.slots) {
+    slot = msg.payload.slots[i]
+    if (slot.slotName == "name") {
+        msg.payload.name = slot.value.value
+        msg.payload.entity = slot.value.value.replace(" ", "_")
+        break
+    }
+}
+return msg
+</pre>
+It loops through the slots and sets the properties name and entity on the payload.
+The entity is almost the same as the name, but replaces spaces with an underscore. The reason behind that is that Home Assistant does not allow spaces in entity names.  
+We need the name as well, because is it used in the text response.
+
+Double click the other Function node and put this in there:
+<pre>for (var i in msg.payload.slots) {
+    slot = msg.payload.slots[i]
+    if (slot.slotName == "state") {
+        msg.payload.state = slot.value.value
+        break
+    }
+}
+return msg
+</pre>
+This node only sets the state as property on the payload.
+
+Connect the nodes like this:  
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-nodered-changelightstate.png)
+
+Now the service call node can be completed. 
+Use `turn_{{payload.state}}` as Service and `light.{{payload.entity}}` as Entity Id. Set the domain to `light`  
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-nodered-servicecall.png)
+
+The last step before the subflow is finished, it to open the properties of the template node and adding `Ok, {{payload.name}} has been turned {{payload.state}}` and be sure to set the Output to "plain text".  
+That is going to be the response Rhasspy is going to speak.  
+
+Click on "Deploy" to save the flow and then return to the main flow.  
+
+### Connecting it all
+Drag the newly created subflow "ChangeLightState" between the two already existing node and connect them.  
+The end result should look like this:
+-image
+
+### Expand the flows
+Whenever a new intent is needed, simply add a switch in the "IntentRecognition" and add an extra output node.  
+Then create another subflow for the intent handling and connected that output to the endSession subflow.  
+Node Red has some really powerful features, which might be more difficult to achieve in Home Assistant
 
 
 
