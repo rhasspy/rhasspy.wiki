@@ -122,7 +122,7 @@ Click on "Deploy" to save the flow and then return to the main flow.
 ### Connecting it all
 Drag the newly created subflow "ChangeLightState" between the two already existing node and connect them.  
 The end result should look like this:
--image
+![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-nodered-result.png)
 
 ### Expand the flows
 Whenever a new intent is needed, simply add a switch in the "IntentRecognition" and add an extra output node.  
