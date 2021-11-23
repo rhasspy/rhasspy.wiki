@@ -60,7 +60,7 @@ As you can see, we also change the "text" to make a more comprehensive response 
 These are some basics about the intent_script, you can expand them to fit your needs in Home Automation
 
 ### Source code
-If you want, you can copy the intent script from here and paste it in your configuration.yaml:
+If you want, you can copy the intent script from here and paste it in your configuration.yaml. Be sure to restart Home Assistant 
 <pre>
 intent:
 intent_script:
