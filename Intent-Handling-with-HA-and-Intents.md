@@ -10,8 +10,10 @@ Debugging can also be hard.
 ### Add configuration
 For using intents, there are two entries needed in the configuration.yaml of Home Assistant, so open the file and add
 
-`intent:`  
-`intent_script:`
+<pre>
+intent:  
+intent_script:
+</pre>
 
 The first is to let Home Asssistant know it can expect incoming intents and the latter is the part where the actual logic is being implemented
 
@@ -44,8 +46,10 @@ Add an action with
 `- service_template: light.turn_{{state}}`
 
 The data is also a template, we replace the space with an underscore to create light.garage_light:  
-``        data:``  
-          ``entity_id: light.{{name.replace(' ','_')}}``  
+<pre>
+data:
+  entity_id: light.{{name.replace(' ','_')}}
+</pre>
 Note that there should be two spaces indentation before entity_id, making your total intent_script like this:  
 ![](https://github.com/rhasspy/rhasspy/blob/master/docs/img/wiki-intentscript-complete.png)
 
@@ -55,3 +59,18 @@ As you can see, we also change the "text" to make a more comprehensive response 
 ### Expand the intent script
 These are some basics about the intent_script, you can expand them to fit your needs in Home Automation
 
+### Source code
+If you want, you can copy the intent script from here and paste it in your configuration.yaml:
+<pre>
+intent:
+intent_script:
+  ChangeLightState:
+    action:
+      - service: mqtt.publish
+        data:
+          payload_template: '{"sessionId": "{{_intent.sessionId}}", "text" : "ok, {{name}} has been turned {{state}}"}'
+          topic: hermes/dialogueManager/endSession
+      - service_template: light.turn_{{state}}
+        data:
+          entity_id: light.{{name.replace(' ','_')}}
+</pre>
