@@ -100,6 +100,26 @@ After implementing this starter, you can further expand your automations.
 Using templates is a powerful way to group your automations.
 Check the documentation on templates [here](https://www.home-assistant.io/docs/configuration/templating/)
 
-
+### Source code
+You can copy the source code from below and copy it in the automation.yaml. Be sure to restart Home Assistant or reload the automations.
+<pre>
+- id: '1637272412410'
+  alias: ChangeLightState
+  description: ''
+  trigger:
+  - platform: event
+    event_type: rhasspy_ChangeLightState
+  condition: []
+  action:
+  - service: mqtt.publish
+    data:
+      topic: hermes/dialogueManager/endSession
+      payload_template: '{"sessionId": "{{trigger.event.data._intent.sessionId}}",
+        "text" : "ok"}'
+  - service_template: light.turn_{{trigger.event.data.state}}
+    data:
+      entity_id: light.{{trigger.event.data.name.replace(' ', '_')}}
+  mode: single
+</pre>
 
 
